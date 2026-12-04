@@ -23,3 +23,6 @@ printf ("4-afficher le tableau des élèves\n");
 printf("quitter\n");
 printf("choix : ");
 scanf("%d",& choix);
+switch(choix){
+case 1:
+if(remplit_note(
