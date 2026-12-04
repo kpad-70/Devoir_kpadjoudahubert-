@@ -25,4 +25,5 @@ printf("choix : ");
 scanf("%d",& choix);
 switch(choix){
 case 1:
-if(remplit_note(
+if(remplit_note(note, TAILLE))saisi=1;
+printf("saisi ok!\n");
