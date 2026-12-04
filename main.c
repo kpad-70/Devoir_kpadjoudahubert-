@@ -17,7 +17,9 @@ int choix;
 do{
 printf("\n-----MENU-----\n");
 printf("1-saisir les notes de la classe (%d notes)\n", TAILLE);
-printf("2-afficher les notes des élèves\n);
+printf("2-afficher les statistiques\n");
 printf("3-trier et afficher les notes \n");
-printf ("afficher le tableau des élèves\n");
-
+printf ("4-afficher le tableau des élèves\n");
+printf("quitter\n");
+printf("choix : ");
+scanf("%d",& choix);
