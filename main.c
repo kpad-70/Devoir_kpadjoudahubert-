@@ -38,4 +38,4 @@ case 3:
 if(! saisi ){printf ("fais 1 d'abord\n");
 trie(note, TAILLE)
 printf ("trie:"); affiche_tab(note , TAILLE); break ;
-case4:printf("matrice%dx%d:\n");N
+case4:printf("matrice%dx%d:\n");NB_ETUDIANT
