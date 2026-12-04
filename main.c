@@ -32,4 +32,4 @@ case2:
 if(saisi!) printf ("fais 1 d'abord \n");
 printf("tableau: ");affiche_tab(note, TAILLE);
 printf("somme=%d min=%d max=%d\n", somme(note, TAILLE),min(note, TAILLE),max( note, TAILLE);
-printf("moyenne=%2.f mediane=%2.f Réussite>=10=%u\n", moyenne(note, TAILLE),mediane(note, TAILLE);
+printf("moyenne=%2.f mediane=%2.f Réussite>=10=%u\n", moyenne(note, TAILLE),mediane(note, TAILLE), reussite( note, TAILLE 10));
