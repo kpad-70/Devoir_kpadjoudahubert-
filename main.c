@@ -27,3 +27,7 @@ switch(choix){
 case 1:
 if(remplit_note(note, TAILLE))saisi=1;
 printf("saisi ok!\n");
+   } else {printf("erreur saisie!\n); break ;
+case2:
+if(saisi!) printf ("fais 1 d'abord \n");
+printf("tableau: ");affiche_tab(note, TAILLE);
