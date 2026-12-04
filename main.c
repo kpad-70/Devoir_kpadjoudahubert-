@@ -15,3 +15,5 @@ int matrice[NB_ETUDIANTS][NB_MATIERES]={
 int saisi=0;
 int choix;
 do{
+printf("\n-----MENU-----\n");
+printf("1-saisir les notes de la classe (%d notes)\n", TAILLE 
