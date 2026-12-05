@@ -38,4 +38,17 @@ case 3:
 if(! saisi ){printf ("fais 1 d'abord\n");
 trie(note, TAILLE)
 printf ("trie:"); affiche_tab(note , TAILLE); break ;
-case4:printf("matrice%dx%d:\n");NB_ETUDIANT
+case4:printf("matrice%dx%d:\n",NB_ETUDIANTS,NB_MATIERES);
+affiche_matrice(NB_ETUDIANTS,MATRICE);
+break;
+case0:
+printf("au revoir!\n");
+default
+printf("choix invalide !");
+break ;
+case0:
+default:
+printf("choix invalide!");
+} while(choix !=0);
+return 0;
+}
